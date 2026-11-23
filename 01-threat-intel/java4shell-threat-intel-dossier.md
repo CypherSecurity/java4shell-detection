@@ -363,8 +363,13 @@ updated **19 November**, V1.0, CVSS 3.1 **8.1**. It covers **Siveillance Control
 Control Pro, all versions**, both **affected with no fix available**. The conditions match the general
 disclosure: affected JVM (including bundled runtimes), x86-64 with AVX-512 VBMI, untrusted Base64 reaching
 the decoder, and a JIT-compiled decoder. Mitigation is the same temporary JVM flag
-(`-XX:-UseBASE64Intrinsics`) until Siemens ships fixes. This is in addition to SSA-272816 (Industrial
-Edge Management Pro V1/V2/Virtual, also no fix).
+(`-XX:-UseBASE64Intrinsics`) until Siemens ships fixes.
+
+**Siemens SSA-272816 moved to V1.1 on 23 November** (verified from the advisory). It remains **no fix**
+for Industrial Edge Management Pro V1, Pro V2 and Virtual (all versions), but the mitigation text is now
+more specific: **block direct internet access**; IEMs should not be directly reachable from the internet
+without restrictions; **inbound access should be limited to authorised sources by firewall rules, while
+outbound connectivity should remain enabled for IEM Pro**. IEM Cloud and Device Kit remain not affected.
 
 **Red Hat (verified, read directly from the Red Hat CVE API 19 November 2026).** Severity **Critical**,
 public date 2026-11-17T21:00Z. Fixed builds released **2026-11-18**: **Red Hat Build of OpenJDK
@@ -405,24 +410,24 @@ statement is Tenable's to publish, and we have not verified affected versions or
 also added to its key takeaways that **no universal exploit exists** and included Keycloak's fixed
 container images.
 
-**Cisco, advisory v1.3 (verified, read directly 20 November 2026 20:37 GMT).** Version **1.3**,
-Interim, **no workarounds**, fixed releases still TBD for most products. Changes in v1.3: **Catalyst Center
-moved from affected to Not affected** (CSCwx86774); **NextFusion Platform was removed** from the affected
-list; **four new products were added** — **Crosswork Hierarchical Controller** (CSCwx86793), **Optical
-Networking Controller** (CSCwx86774), **HyperFlex HX Data Platform**, and **Unified Contact Center
-Enterprise Cloud Connect** (15.0(1)SU3 TBD); and **Secure Network Analytics** gained bug IDs
-**CSCwx91710 / CSCwx91711** with patches planned for releases **7.6.1, 7.6.0 and 7.5.3** (date TBD). The
-advisory now lists as affected: Smart PHY; Connected Mobile Experiences (11.2 TBD); Secure Network
-Analytics; Secure Workload; Cisco IQ Virtual Appliance (v1.3.2 TBD); Crosswork Assurance User Experience;
-Crosswork Hierarchical Controller; Crosswork Workflow Manager; License/Smart Software Manager On-Prem
-(CSCwx86829, 10-202701 TBD); cnBNG (CSCwx86764, 2027.01 TBD); Optical Networking Controller; Optical
-Network Planner (26.4.1+); Services as Code CAF (CSCwx86765, CAF 1.33 TBD); Splunk AppDynamics On-Prem
-Enterprise Console and Virtual Appliance (CSCwx86817, 27.1.0 TBD); Ultra Cloud Core NRF (CSCwx86832) and
-SMI; HyperFlex HX Data Platform; Intersight Virtual Appliance; Finesse (CSCwx86820, 15.0(1)SU3 TBD);
-UCCE (CSCwx86838); UCCE Cloud Connect (15.0(1)SU3 TBD); Unified Customer Voice Portal (CSCwx86786);
-Unified Intelligence Center (CSCwx86841, 15.0(1)SU3 TBD); Virtualized Voice Browser (CSCwx86842).
-Several earlier "Not affected" entries stand (SD-WAN Controller/Manager/Validator, ISE, IOS XE, IOS XR,
-Nexus Dashboard, NX-OS, ASA, FMC, FTD, UCS Director, UCS Central).
+**Cisco, advisory v1.4 (verified, read directly 23 November 2026 20:32 GMT).** Version **1.4**,
+Interim, **no workarounds**, fixed releases still TBD. The v1.4 change is mostly **bug-ID assignment
+across rows that previously said only "Affected"**, plus one addition: **Unified Contact Center Express
+(CSCwx86840)** joins the affected list. Current affected set with bug IDs: Smart PHY (CSCwx86830);
+Connected Mobile Experiences (CSCwx86808, 11.2 TBD); Secure Network Analytics (CSCwx91710 / CSCwx91711,
+patches planned 7.6.1, 7.6.0 and 7.5.3, date TBD); Secure Workload (CSCwx86788); Cisco IQ Virtual
+Appliance (CSCwx86800, v1.3.2 TBD); Crosswork Assurance User Experience (CSCwx86808); Crosswork
+Hierarchical Controller (CSCwx86793); License / Smart Software Manager On-Prem (CSCwx86829, 10-202701
+TBD); cnBNG (CSCwx86764, 2027.01 TBD); Optical Networking Controller (CSCwx86774); Optical Network
+Planner (CSCwx86809, affects 26.4.1 and later); Services as Code CAF (CSCwx86765, CAF 1.33 TBD); Splunk
+AppDynamics On-Premises Enterprise Console (CSCwx86817); Splunk AppDynamics On-Premises Virtual Appliance
+(CSCwx86817, 27.1.0 TBD); Ultra Cloud Core Network Repository Function (CSCwx86832); Finesse (CSCwx86820,
+15.0(1)SU3 TBD); Unified Contact Center Enterprise (CSCwx86838); UCCE Cloud Connect (CSCwx86822,
+15.0(1)SU3 TBD); UCC Express (CSCwx86840); Unified Customer Voice Portal (CSCwx86786); Unified
+Intelligence Center (CSCwx86841, 15.0(1)SU3 TBD); Virtualized Voice Browser (CSCwx86842). Rows still
+without bug IDs: Crosswork Workflow Manager, Ultra Cloud Core Subscriber Microservices Infrastructure,
+HyperFlex HX Data Platform, Intersight Virtual Appliance. Catalyst Center, NextFusion, IOS XE and UCS
+Central remain **Not affected**.
 
 **Apache Shiro (verified, read directly 18 November 2026).** Not a vulnerability in Shiro itself, but
 Shiro's `CookieRememberMeManager` Base64-encodes serialized identity data into the remember-me cookie and
