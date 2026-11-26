@@ -154,7 +154,7 @@ CSRF tokens and file uploads, often before any credential check.
 | Independent RCE reproduction | **not shown** publicly; Check Point says labs reproduced crashes and memory disclosure only |
 | Root cause public | yes, since disclosure; Check Point claims a triggering input was visible since 9 September 2026 (unverified) |
 | National CERT position | Canadian Centre for Cyber Security (AL26-029, 17 Nov): "not aware of active exploitation at this time, but that can change quickly"; CIRCL (TR-104, 18 Nov): not independently confirmed; Cisco Talos (17 Nov): not observed, anticipates probing soon. **Verified quotes, all as of 17–18 Nov** |
-| Commercial exploit availability | **VulnCheck states a full RCE exploit is available to its Initial Access Intelligence customers as of 6 PM EST, 17 November**, with a version scanner, PCAP and detection rules. Not public, not verified by us. This is capability distribution, not evidence of use |
+| Commercial exploit availability | **VulnCheck states a full RCE exploit is available to its Initial Access Intelligence customers as of 6 PM EST, 17 November** (version scanner, PCAP, Snort/Suricata/Sigma/YARA rules). **Updated 25 November: VulnCheck says it also has RCE exploit variants for Jenkins, Terrakube and CrushFTP.** Not public, not verified by us; capability distribution, not evidence of use |
 
 Assessment: the barrier to a first working exploit is **not** the trigger, it is the per-product
 heap shaping. Expect product-specific exploits to appear in the coming days to weeks. A KEV addition
@@ -185,6 +185,16 @@ fix PR opened 9 September, closed unmerged on 4 November, with the Oracle fix ar
 compromise; no RCE is claimed for it. The Jenkins/Keycloak/Elasticsearch PoCs are Calif's own product-
 specific work, released as claims with PoCs withheld. What this adds for defenders is motive to hunt
 pre-September crash telemetry as well as post-17-November exploitation attempts.
+
+**Commercial exploit variants, 25 November (vendor-reported, not verified by us).** VulnCheck's write-up now
+says that in addition to the full RCE exploit available to Initial Access Intelligence customers since
+17 November, it has **RCE exploit variants for Jenkins, Terrakube and CrushFTP** as of 25 November. That
+extends commercially distributed product-specific capability to three widely deployed applications, one
+of them (CrushFTP) commonly internet-facing. The same write-up repeats that the RCE bar is high (heap
+grooming plus a target-specific disclosure path), that Calif's public PoC only triggers the vulnerability,
+and that its own testing found `-XX:-UseBASE64Intrinsics` and `-XX:UseAVX=2` stop the overflow on
+OpenJDK 17, 21 and 25. **Calibrated:** this is a vendor claim about its own product, not a public exploit,
+not independently tested by us, and not evidence that anyone has used it.
 
 **Observed PoC ecosystem (18 Nov 2026, verified against repository metadata):** GitHub returns 32
 repositories for "java4shell" and 31 for the CVE id. The most-starred is `ikow/java4shell-poc` (★104),
@@ -427,7 +437,9 @@ AppDynamics On-Premises Enterprise Console (CSCwx86817); Splunk AppDynamics On-P
 Intelligence Center (CSCwx86841, 15.0(1)SU3 TBD); Virtualized Voice Browser (CSCwx86842). Rows still
 without bug IDs: Crosswork Workflow Manager, Ultra Cloud Core Subscriber Microservices Infrastructure,
 HyperFlex HX Data Platform, Intersight Virtual Appliance. Catalyst Center, NextFusion, IOS XE and UCS
-Central remain **Not affected**.
+Central remain **Not affected**. The advisory's action links now also reference **Snort rules
+1:67502–1:67513 and 1:301754**, so Cisco has published vendor-side detection signatures for the
+vulnerability alongside the advisory.
 
 **Apache Shiro (verified, read directly 18 November 2026).** Not a vulnerability in Shiro itself, but
 Shiro's `CookieRememberMeManager` Base64-encodes serialized identity data into the remember-me cookie and
