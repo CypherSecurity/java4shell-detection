@@ -420,10 +420,13 @@ statement is Tenable's to publish, and we have not verified affected versions or
 also added to its key takeaways that **no universal exploit exists** and included Keycloak's fixed
 container images.
 
-**Cisco, advisory v1.4 (verified, read directly 23 November 2026 20:32 GMT).** Version **1.4**,
-Interim, **no workarounds**, fixed releases still TBD. The v1.4 change is mostly **bug-ID assignment
-across rows that previously said only "Affected"**, plus one addition: **Unified Contact Center Express
-(CSCwx86840)** joins the affected list. Current affected set with bug IDs: Smart PHY (CSCwx86830);
+**Cisco, advisory v1.5 (verified, read directly 30 November 2026 21:31 GMT).** Version **1.5**,
+Interim, **no workarounds**; the first **fixed-release ETAs** now appear: **Smart PHY 27.1 (Mar 2027)**,
+**Secure Workload 4.1 (Feb 2027)**, **Cisco IQ VA v1.3.2 (Dec 2027)**, **Crosswork Workflow Manager 3.0
+(Dec 2026)**, **Optical Network Planner 27.2.1 (TBD)**, **Ultra Cloud Core SMI 2027.01.1 (Jan 2027)**,
+**Intersight VA 1.1.9 (TBD, now CSCwx94266)**, and **Optical Networking Controller CSCwx86810**. Splunk
+AppDynamics On-Prem VA remains **27.1.0 (TBD)**. No fix has shipped yet. The v1.4 change added **Unified Contact Center Express (CSCwx86840)** to the affected list and assigned
+bug IDs across previously plain rows; v1.5 adds ETAs rather than new products. Current affected set with bug IDs: Smart PHY (CSCwx86830);
 Connected Mobile Experiences (CSCwx86808, 11.2 TBD); Secure Network Analytics (CSCwx91710 / CSCwx91711,
 patches planned 7.6.1, 7.6.0 and 7.5.3, date TBD); Secure Workload (CSCwx86788); Cisco IQ Virtual
 Appliance (CSCwx86800, v1.3.2 TBD); Crosswork Assurance User Experience (CSCwx86808); Crosswork
