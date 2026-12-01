@@ -375,11 +375,14 @@ disclosure: affected JVM (including bundled runtimes), x86-64 with AVX-512 VBMI,
 the decoder, and a JIT-compiled decoder. Mitigation is the same temporary JVM flag
 (`-XX:-UseBASE64Intrinsics`) until Siemens ships fixes.
 
-**Siemens SSA-272816 moved to V1.1 on 23 November** (verified from the advisory). It remains **no fix**
-for Industrial Edge Management Pro V1, Pro V2 and Virtual (all versions), but the mitigation text is now
-more specific: **block direct internet access**; IEMs should not be directly reachable from the internet
-without restrictions; **inbound access should be limited to authorised sources by firewall rules, while
-outbound connectivity should remain enabled for IEM Pro**. IEM Cloud and Device Kit remain not affected.
+**Siemens SSA-272816 moved to V1.1 on 23 November, then to V1.2 on 1 December with fixes released**
+(verified from the advisory). V1.1 added mitigation detail (**block direct internet access**; IEMs should
+not be directly reachable from the internet without restrictions; **inbound limited to authorised sources
+by firewall rules, outbound kept for IEM Pro**). **V1.2 (last update 2026-12-01) now lists fixed
+versions**: **Industrial Edge Management Pro V1: update to V1.15.21** (all versions before it affected);
+**Pro V2: update to V2.3.3**; **Virtual: update to V3.0.3**. Siemens says it "has released new versions for
+the affected products" and provides the IE Hub link. IEM Cloud and Device Kit remain not affected. So the
+Industrial Edge line has moved from "no fix" to "fixed versions available" as of 1 December.
 
 **Red Hat (verified, read directly from the Red Hat CVE API 19 November 2026).** Severity **Critical**,
 public date 2026-11-17T21:00Z. Fixed builds released **2026-11-18**: **Red Hat Build of OpenJDK
