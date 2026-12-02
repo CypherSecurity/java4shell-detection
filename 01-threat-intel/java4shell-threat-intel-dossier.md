@@ -417,14 +417,21 @@ bookworm pocket still carries `17.0.19+10-1~deb12u2` until a point release, whic
 call Debian 12 vulnerable; patch through the security/DLA channel. sid/forky carry fixed packages for
 the newer lines.
 
-**Tenable (vendor-reported product statement, 19 November).** Tenable's update states that its product
-statement lists **Tenable Enclave Security and Tenable OT as affected** by CVE-2026-114938; the full
-statement is Tenable's to publish, and we have not verified affected versions or fixed builds. Tenable
+**Tenable (vendor-reported product statement, 19 November; updated 2 December).** The 19 November update
+listed **Tenable Enclave Security and Tenable OT as affected**. On **2 December** Tenable says its
+statement now "lists all affected Tenable products including available patches"; the product-level detail
+sits behind its own page and we have not verified versions or patch levels. Treat as vendor-reported and
+check the Tenable statement for your products. Tenable
 also added to its key takeaways that **no universal exploit exists** and included Keycloak's fixed
 container images.
 
-**Cisco, advisory v1.5 (verified, read directly 30 November 2026 21:31 GMT).** Version **1.5**,
-Interim, **no workarounds**; the first **fixed-release ETAs** now appear: **Smart PHY 27.1 (Mar 2027)**,
+**Cisco, advisory v1.6 (verified, read directly 2 December 2026 19:47 GMT).** Version **1.6**, now
+**Final** (no longer Interim), **no workarounds**. **Splunk AppDynamics fixes are available** (see
+SVD-2026-1102): **Agents — available; Enterprise Console 26.7.4; Virtual Appliance 26.7.2 or later**.
+**Cisco IQ Virtual Appliance** is now **v1.3.2 (Dec 2026)** (previously mistyped Dec 2027). **Private 5G**
+(CSCwx86784) joins the affected list at 11.95.0 (TBD). **Ultra Cloud Core SMI** is CSCwx86799, 2027.01.1
+(Jan 2027); **HyperFlex HX** CSCwx86796, patch planned Jan 2027; **Finesse, UCCE Cloud Connect and
+Unified Intelligence Center** are 15.0(1)SU3 (Jan 2027). Earlier ETAs stand: **Smart PHY 27.1 (Mar 2027)**,
 **Secure Workload 4.1 (Feb 2027)**, **Cisco IQ VA v1.3.2 (Dec 2027)**, **Crosswork Workflow Manager 3.0
 (Dec 2026)**, **Optical Network Planner 27.2.1 (TBD)**, **Ultra Cloud Core SMI 2027.01.1 (Jan 2027)**,
 **Intersight VA 1.1.9 (TBD, now CSCwx94266)**, and **Optical Networking Controller CSCwx86810**. Splunk
