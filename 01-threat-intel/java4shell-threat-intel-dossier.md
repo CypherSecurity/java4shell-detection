@@ -216,11 +216,11 @@ GreyNoise reports scanning and exploitation attempts against CVE-2026-114938:
 - **4 source IPs** sent a Java4Shell trigger-shaped value in an HTTP `Authorization` header (Basic or
   Bearer) by 22:00 UTC on 18 Nov: `31.76.87[.]52`, `217.138.216[.]145`, `45.13.212[.]209`,
   `134.82.73[.]91`. By **20 Nov 20:00 UTC the count was 7 IPs and 261 shaped requests**, still **0
-  successful intrusions**; by **3 Dec 12:00 UTC it was 10 IPs and 271 shaped requests**, and by **17:00 UTC 10 IPs and 299 shaped
+  successful intrusions**; by **3 Dec 12:00 UTC it was 10 IPs and 271 shaped requests**, by **17:00 UTC 10 IPs and 299 shaped requests**, and by **22:00 UTC 10 IPs and 311 shaped
   requests**, still **0 successful intrusions**.
 - **69 shaped requests by 20:00 UTC, 117 by 22:00 UTC on 18 Nov, 125 at 07:00, 187 at 09:00, 192 at
   14:00 and 197 at 21:00 on 19 Nov; then 197 through 19:00 on 20 Nov, a step to 261 by 20:00 (+64 in
-  an hour, +32%), flat at 261 until 3 Dec 07:00, then 271 with 10 IPs at 12:00 and 299 at 17:00 on 3 Dec**, against paths
+  an hour, +32%), flat at 261 until 3 Dec 07:00, then 271 with 10 IPs at 12:00, 299 at 17:00 and 311 at 22:00 on 3 Dec**, against paths
   such as `/`, `/api/`, `/rest/api-application/1.0/application-info` and `/rpc/xml`.
 - **0 successful intrusions**; GreyNoise states it has "not confirmed successful exploitation against
   GreyNoise gridpoints yet".
