@@ -385,6 +385,14 @@ versions**: **Industrial Edge Management Pro V1: update to V1.15.21** (all versi
 the affected products" and provides the IE Hub link. IEM Cloud and Device Kit remain not affected. So the
 Industrial Edge line has moved from "no fix" to "fixed versions available" as of 1 December.
 
+**New: Siemens SSA-489635, V1.0, published 8 December 2026 (CVSS 8.1).** Covers **Private Mendix Platform**:
+**V1.24, V2.8.0 and V2.8.1, all versions before V2.8.2**, are affected. Siemens's remediation is to **pull
+updated runtime base images**: from the Private Cloud Registry for V1.24 and V2.8.0
+(`private-cloud.registry.mendix.com/app-building-blocks`) and from the OCI registry for V2.8.1
+(`registry.mendix.com/private-cloud/app-building-blocks`). NVD added the advisory as the 15th reference on
+8 December and moved the record to `Modified` while doing so; scores, CWE and exploitation status are
+unchanged.
+
 **Red Hat (verified, read directly from the Red Hat CVE API 19 November 2026).** Severity **Critical**,
 public date 2026-11-17T21:00Z. Fixed builds released **2026-11-18**: **Red Hat Build of OpenJDK
 17.0.21.1**, **21.0.13.1** and **25.0.5.1** (portable and Windows packages). **RHEL channel errata
