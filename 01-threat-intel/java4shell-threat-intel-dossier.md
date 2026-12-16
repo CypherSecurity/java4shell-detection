@@ -434,8 +434,13 @@ check the Tenable statement for your products. Tenable
 also added to its key takeaways that **no universal exploit exists** and included Keycloak's fixed
 container images.
 
-**Cisco, advisory v1.6 (verified, read directly 2 December 2026 19:47 GMT).** Version **1.6**, now
-**Final** (no longer Interim), **no workarounds**. **Splunk AppDynamics fixes are available** (see
+**Cisco, advisory v1.7 (verified, read directly 16 December 2026 16:44 GMT).** Version **1.7**,
+**Final**, and **Workarounds: Yes** for the first time: Cisco says workarounds exist for a number of
+products to **disable the Java features that lead to the vulnerable condition**, with the specific
+workaround in each product's tracking defect. There is no single universal workaround. Other v1.7 changes:
+**Optical Networking Controller** bug ID is now **CSCwx86823** with **26.4.1 (TBD)**; **License (Smart
+Software Manager) On-Prem** is **10-202701 (Feb 2027)**; **Private 5G** is 11.86.0 (TBD); CAF 1.33 and Cisco
+IQ VA 1.3.2 (Dec 2026) unchanged in substance. v1.6's shipped fixes stand: **Splunk AppDynamics fixes are available** (see
 SVD-2026-1102): **Agents — available; Enterprise Console 26.7.4; Virtual Appliance 26.7.2 or later**.
 **Cisco IQ Virtual Appliance** is now **v1.3.2 (Dec 2026)** (previously mistyped Dec 2027). **Private 5G**
 (CSCwx86784) joins the affected list at 11.95.0 (TBD). **Ultra Cloud Core SMI** is CSCwx86799, 2027.01.1
